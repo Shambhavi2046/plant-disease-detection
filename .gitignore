@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Dataset (do NOT upload images)
+data/
+
+# Model weights
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
